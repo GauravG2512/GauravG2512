@@ -4,7 +4,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=760&lines=Hey,+I'm+Gaurav;Full+Stack+Developer+%7C+AI%2FML+Builder;React+%7C+Next.js+%7C+FastAPI+%7C+Django+%7C+Node.js;Data+Warehousing+%7C+Machine+Learning+%7C+Computer+Vision;3rd-Year+IT+Undergrad+%40+VIT+Mumbai+%2728)](https://git.io/typing-svg)
 
-![Pixel Cat](https://raw.githubusercontent.com/Mayur-Pagote/README_Design_Kit/main/public/Assets/Pixel%20Cat.gif)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gaurav-ghude-987b85258)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gaurav.ghude@vit.edu.in)
